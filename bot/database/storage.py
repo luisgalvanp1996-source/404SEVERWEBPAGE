@@ -1,5 +1,5 @@
 #storage.py
-
+# Archivo no usado de momento
 # Cada usuario tiene su lista
 listas_super = {}
 
